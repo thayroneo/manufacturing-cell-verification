@@ -2,15 +2,15 @@
 
 O D3 verifica os eventos registrados com os monitores Java gerados pelo PObserve. O corpus desta entrega é **sintético**. Não representa operação de uma célula física. D1 é de Thayrone; D2 é de Micael; esta entrega corresponde ao D3.
 
-## Entrada rápida neste computador
+## Execução rápida no clone
 
-A partir de `C:\Users\55839\Desktop\Manufacturing Cell`, execute:
+A partir de `Projects/ProjectManufacturingCell2026`, use o runner versionado e informe o caminho local do CLI PObserve:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\EXECUTAR_D3.ps1
+python tools/d3_run.py --cli "CAMINHO/PObserve-1.0.0.jar"
 ```
 
-O launcher local configura o ambiente desta execução e usa as ferramentas instaladas no disco D:. O código e a evidência ficam nesta cópia do repositório. Para outra máquina, siga as instruções portáveis abaixo.
+O runner usa os arquivos e evidências deste clone. Não há dependência de caminho de usuário, unidade de disco ou launcher externo. Para executar a campanha em partes, siga as instruções abaixo.
 
 ## Reprodução em outra máquina
 
